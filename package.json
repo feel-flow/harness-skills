@@ -1,0 +1,12 @@
+{
+  "name": "@feel-flow/harness-skills",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Agent Skills pack for Harness Engineering",
+  "scripts": {
+    "sync": "node scripts/sync.mjs"
+  },
+  "license": "MIT"
+}
+
